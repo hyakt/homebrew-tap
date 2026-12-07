@@ -9,10 +9,8 @@ Personal Homebrew tap for distributing CLI tools and macOS apps.
 
 ## Install
 ```bash
-brew tap hyakt/tap
-brew trust hyakt/tap
-brew install <formula-name>
-brew install --cask <cask-name>
+brew install hyakt/tap/<formula-name>
+brew install --cask hyakt/tap/<cask-name>
 ```
 
 Casks backed by private GitHub releases (`spotrec`, `yaku`) authenticate via `HOMEBREW_GITHUB_API_TOKEN` or an active `gh auth login` session.
