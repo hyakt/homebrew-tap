@@ -1,8 +1,8 @@
 require_relative "../lib/github_private_release_download_strategy"
 
 cask "spotrec" do
-  version "0.4.0"
-  sha256 "6f3a721cc3c8d65e5d2a54fb22603d7df56dbd29050ab6089c3aa9f01b82b907"
+  version "0.5.0"
+  sha256 "cd136ef567c9e71ce623d0075627e2932b3b96077970a6b480f4f890643f29ee"
 
   url "https://github.com/hyakt/spotrec/releases/download/v#{version}/spotrec-#{version}-arm64.zip",
       using: GitHubPrivateReleaseDownloadStrategy
